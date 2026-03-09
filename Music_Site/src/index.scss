@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.css");
+
+:root {
+  /* base */
+  --bg: #ffffff;
+  --bg-secondary: #f0f0f0;
+  --text: #000000;
+  --text-secondary: #6b7280;
+
+  /* surfaces */
+  --card: #f3f4f6;
+  --border: #e5e7eb;
+
+  /* brand */
+  --primary: #00694dfe;
+  --primary-light: #01674ca6;
+  --primary-hover: #01523dfe;
+  --primary-contrast: #ffffff;
+
+  /* states */
+  --danger: #ef4444;
+  --danger-hover: #dc2626;
+
+  /* form */
+  --input-bg: #ffffff;
+  --input-text: #111827;
+  --input-border: #d1d5db;
+  --input-border-hover: #9ca3af;
+  --input-border-focus: #2563eb;
+  --input-placeholder: #9ca3af;
+  --input-disabled-bg: #f3f4f6;
+  --input-disabled-text: #9ca3af;
+  --input-label: #374151;
+  --focus-shadow: rgba(37, 99, 235, 0.15);
+  --error-shadow: rgba(239, 68, 68, 0.15);
+
+  /* button */
+  --button-bg: #ffffff;
+  --button-text: #111827;
+  --button-hover-bg: #e5e5e5;
+
+  /* misc */
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --transition: all 0.3s ease;
+
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color: var(--text);
+}
+
+:root[data-theme="dark"] {
+  /* base */
+  --bg: #0b200e;
+  --bg-secondary: #191919;
+  --text: #e5e7eb;
+  --text-secondary: #9ca3af;
+
+  /* surfaces */
+  --card: #111827;
+  --border: #1f2937;
+
+  /* brand */
+  --primary: #004e39fe;
+  --primary-light: #00412fa6;
+  --primary-hover: #004734fe;
+  --primary-contrast: #ffffff;
+
+  /* states */
+  --danger: #f87171;
+  --danger-hover: #ef4444;
+
+  /* form */
+  --input-bg: #06100a;
+  --input-text: #e5e7eb;
+  --input-border: #334155;
+  --input-border-hover: #475569;
+  --input-border-focus: #6d7dff;
+  --input-placeholder: #64748b;
+  --input-disabled-bg: #1e293b;
+  --input-disabled-text: #475569;
+  --input-label: #cbd5e1;
+  --focus-shadow: rgba(109, 125, 255, 0.3);
+  --error-shadow: rgba(248, 113, 113, 0.3);
+
+  /* button */
+  --button-bg: #1e293b;
+  --button-text: #e5e7eb;
+  --button-hover-bg: #334155;
+
+  /* misc */
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+html {
+  font-family: "Roboto", sans-serif;
+}

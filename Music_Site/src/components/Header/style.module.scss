@@ -1,0 +1,45 @@
+.nav {
+  background-color: var(--primary);
+  width: 100%;
+  transition: var(--transition);
+}
+
+.inner {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10px;
+  font-size: 24px;
+  color: var(--text);
+}
+
+.leftPart {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  a {
+    color: var(--text);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    &.active {
+      color: var(--input-bg);
+    }
+  }
+}
+
+.rightPart {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  a {
+    color: var(--text);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    &.active {
+      color: var(--input-bg);
+    }
+  }
+}

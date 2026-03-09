@@ -1,0 +1,18 @@
+.layout {
+  min-height: 100vh;
+  min-width: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-secondary);
+  transition: var(--transition);
+}
+
+.content {
+  flex: 1;
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  background: var(--bg);
+  padding: 20px;
+  transition: var(--transition);
+}
